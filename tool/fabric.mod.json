@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mincailink",
+  "version": "2.0.0-cloud.1",
+  "name": "MincaiLink",
+  "mixins": [
+    {
+      "config": "mincailink.mixins.json",
+      "environment": "server"
+    }
+  ],
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "mincailink.Host"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "26.4",
+    "java": ">=25"
+  }
+}

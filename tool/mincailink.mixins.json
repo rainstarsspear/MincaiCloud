@@ -1,0 +1,1 @@
+{"required":false,"minVersion":"0.8","package":"mincailink.mixin","compatibilityLevel":"JAVA_21","server":["PortMixin"],"injectors":{"defaultRequire":1}}

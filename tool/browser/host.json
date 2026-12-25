@@ -1,0 +1,9 @@
+{
+  "name": "cn.mincai.consolelink",
+  "description": "Mincai console bridge",
+  "path": "host.cmd",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://lpdcojnghbamfippmhfkpgfpdflgipoe/"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "format": "whale-plugin/1",
+  "level": 4,
+  "id": "mincai-cloud",
+  "name": "民财云端轻量版",
+  "author": "MincaiLink",
+  "version": "1.0.1",
+  "minAppVersion": "4.3.0",
+  "description": "指定群与游戏的普通聊天双向同步，仅使用本机共享目录。",
+  "entry": "plugin.js",
+  "runtime": "node-full",
+  "provides": {
+    "chat.received@1": {
+      "mode": "observe",
+      "scope": "all"
+    },
+    "task.tick@1": {
+      "mode": "schedule",
+      "scope": "all",
+      "intervalSeconds": 1
+    }
+  },
+  "calls": [
+    "message.send@1",
+    "bridge.status@1"
+  ],
+  "settingsSchema": {
+    "type": "object",
+    "properties": {
+      "groupId": {
+        "type": "string",
+        "title": "群 ID（留空可发送 #互通识别 查询）",
+        "maxLength": 120
+      },
+      "groupName": {
+        "type": "string",
+        "title": "群名",
+        "maxLength": 80
+      },
+      "enabled": {
+        "type": "boolean",
+        "title": "开启双向转发"
+      }
+    },
+    "additionalProperties": false
+  },
+  "executionTimeoutMs": 10000,
+  "appCompatibility": [
+    {
+      "minAppVersion": "4.3.0",
+      "appEpoch": 1
+    },
+    {
+      "minAppVersion": "1.0.0",
+      "appEpoch": 2
+    }
+  ]
+}

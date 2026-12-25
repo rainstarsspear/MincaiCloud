@@ -1,0 +1,15 @@
+**/settings.json
+**/exchange/
+**/upstream/
+**/*.pair
+**/*.bak
+**/*.before-*
+**/simulation-*/
+**/.env*
+**/__pycache__/
+**/*.key
+**/*.pem
+**/*.pfx
+**/mincai-image.tar
+**/node_modules/
+**/classes/

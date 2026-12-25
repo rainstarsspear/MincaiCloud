@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "民财互通 · 简幻欢控制台",
+  "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqucA3RvYuq7QYeR2TqxCw3zzdfFbPJAhpzPKCx/2T1cEu3LO75XSc7yY/Cf1ZZ/tL/4I5g25xHwkH0YLYew7Xo9Pp2Ml3a8416hKKjh7I8BTrHXJv0mVzJg2pkLx6f6crRwKp9XFONsYTqcsaqKqixtmz9SLSvlMvh6kuUoUij4m6ioQmzJj/bPCnk5LIpBRxLPAvt36n+F7BggFJUrd1rPrqbce5Fil/8R27oAVY0fWLpt0wx0yhkDQtNG7tvDm4QIKlS7X0XBZaYI0n+7pGHRWHRd9YeX7+JAj+McdKXk756iB9Z4Gj3r1sC01yXWVvz/LwrHHMIsipYbh5u8EAQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "打开互通面板"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
