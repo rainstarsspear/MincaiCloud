@@ -6,6 +6,15 @@
 
 在群里问“今晚谁上线？”，游戏里可以回一句“我在！”。这套工具把指定微信群和 Fabric 服务端的普通文字聊天连起来。玩家无需安装客户端模组。仓库保留了本次联调使用的基础版本和后续独立补丁。
 
+## 与鲸鲸（Whale Girl）的关系
+
+MincaiCloud 是基于开源项目 [鲸鲸（Whale Girl）](https://github.com/whalegirl12/whale_girl) 开发的第三方 MC 互通工具，由本仓库独立维护。感谢鲸鲸作者和贡献者为微信接入提供基础支持。
+
+- **鲸鲸**提供 Linux 无桌面运行环境、微信消息收发桥接和插件接口。
+- **MincaiCloud** 通过[微信侧插件](tool/plugin/plugin.js)对接鲸鲸，再通过[中转服务](tool/relay.cjs)连接 [Fabric 服务端模组](tool/src/Host.java)，负责群绑定、双向转发、去重和回声过滤。
+
+[部署脚本](tool/lite.sh)使用鲸鲸的[固定版本 d710f886](https://github.com/whalegirl12/whale_girl/tree/d710f886a4a9f8ca30a77742fb1adb15685ef284)。鲸鲸采用 [AGPL-3.0 许可](https://github.com/whalegirl12/whale_girl/blob/d710f886a4a9f8ca30a77742fb1adb15685ef284/LICENSE)。本仓库的导航优化和长文本适配是针对该版本的独立补丁，升级鲸鲸前请先核对兼容性。
+
 ## 视频章节
 
 | 时间 | 内容 | 对应文件 |
