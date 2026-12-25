@@ -2,6 +2,10 @@
 
 [![我和 AI 彻夜长谈，终于做出了 MC 微信聊天互通神器](media/cover.png)](media/tutorial.mp4)
 
+**[45 秒竖屏宣传片 · 没登 MC，队友却在微信喊我救火！](media/promo.mp4)**　·　[封面](media/promo-cover.png)　·　[字幕](media/promo.zh-CN.srt)
+
+像素动画剧情演示，聊天内容为虚构示例。
+
 **[观看或下载教程视频](media/tutorial.mp4)　·　[中文字幕](media/tutorial.zh-CN.srt)　·　[部署手册](tool/README.md)　·　[服务端源码](tool/src)**
 
 在群里问“今晚谁上线？”，游戏里可以回一句“我在！”。这套工具把指定微信群和 Fabric 服务端的普通文字聊天连起来。玩家无需安装客户端模组。仓库保留了本次联调使用的基础版本和后续独立补丁。
